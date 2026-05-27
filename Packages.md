@@ -12,6 +12,7 @@ This is a flat, human-readable view of the registry. The machine-readable index 
 | `Cladistics` | 0.1.0 | Phylogenetic cladistic analysis |
 | `Cliodynamics` | 0.1.0 | Mathematical modelling of historical dynamics |
 | `Cliometrics` | 0.1.0 | Quantitative historical economics |
+| `EchoTypes` | 0.2.0 | Echo-types runtime — companion to the nextgen-languages Echo type system |
 | `Exnovation` | 0.1.0 | Technology phase-out analysis |
 | `FirmwareAudit` | 0.1.0 | Firmware integrity auditing |
 | `HackenbushGames` | 0.1.0 | Combinatorial game theory (Hackenbush) |
@@ -21,6 +22,7 @@ This is a flat, human-readable view of the registry. The machine-readable index 
 | `JuliaForChildren` | 0.1.0 | Educational Julia for young learners |
 | `JuliaPackageSpitter` | 0.1.0 | Julia package quality auditing |
 | `KnotTheory` | 0.1.0 | Knot theory and invariants |
+| `KRLAdapter` | 0.1.0 | Knowledge Representation Layer adapter |
 | `Lithoglyph` | 0.1.0 | Lithographic data processing |
 | `LowLevel` | 0.1.0 | Low-level systems programming utilities |
 | `MacroPower` | 0.1.0 | Advanced Julia metaprogramming |
@@ -37,9 +39,10 @@ This is a flat, human-readable view of the registry. The machine-readable index 
 | `SoftwareSovereign` | 0.1.0 | Software sovereignty analysis |
 | `TradeUnionist` | 0.1.0 | Labour rights data analysis |
 | `ViableSystems` | 0.1.0 | Viable Systems Model (VSM) implementation |
+| `ViperPkg` | 0.1.0 | Julia bindings for the `julia-the-viper` Viper language |
 | `ZeroProb` | 0.1.0 | Zero-probability event analysis |
 
-**Count:** 34 packages.
+**Count:** 37 packages.
 
 ## Layout on disk
 
