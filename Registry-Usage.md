@@ -54,7 +54,7 @@ If you also have JuliaRegistries/General installed and a package exists in both,
 ZeroProb = "..."
 
 [compat]
-ZeroProb = "= 0.1.0"
+ZeroProb = "= 0.1.1"
 ```
 
 ## Remove the registry

@@ -23,7 +23,7 @@ A self-hosted Julia package registry that aggregates the [hyperpolymath](https:/
 | License | [PMPL-1.0-or-later](https://github.com/hyperpolymath/palimpsest-license) |
 | OpenSSF Best Practices | Tracked |
 | CRG test grade | [C — achieved 2026-04-04](https://github.com/hyperpolymath/julia-professional-registry/blob/main/TEST-NEEDS.md) |
-| Currently registered | 37 packages (see [[Packages]]) |
+| Currently registered | 41 packages (see [[Packages]]) |
 | Governance model | BDFL (see [[Governance]]) |
 
 ## How this wiki is structured
